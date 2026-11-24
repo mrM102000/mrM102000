@@ -18,6 +18,8 @@
 
 <br>
 
+<a href="https://github.com/mrM102000"><img src="assets/activity.svg" width="100%" alt="Activity over the last 12 months: contribution heatmap, total contributions, active days, longest streak and busiest day. Refreshed daily."></a>
+
 <a href="https://moinuddeen.netlify.app"><img src="assets/stack.svg" width="100%" alt="Stack: TypeScript, JavaScript, Python, PHP, MQL5, React, Next.js, Node.js, Express, Tailwind CSS, Prisma, Claude, GPT, Gemini, Ollama, OpenRouter, n8n, Docker, MySQL, MongoDB, Git, GitHub, Netlify."></a>
 
 <a href="https://moinuddeen.netlify.app"><img src="assets/motto.svg" width="100%" alt="Dream bigger. Build better. Grow global."></a>
