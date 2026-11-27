@@ -36,7 +36,7 @@
 <g clip-path="url(#card)">
   <rect width="1200" height="440" fill="#050505"/>
   <text x="80" y="70" class="caps kick">Activity</text>
-  <text x="1120" y="70" text-anchor="end" class="caps kick">Last 12 months · updated 26 Nov 2026</text>
+  <text x="1120" y="70" text-anchor="end" class="caps kick">Last 12 months · updated 27 Nov 2026</text>
   <line x1="80" y1="96" x2="1120" y2="96" stroke="#232323"/>
   <text x="80" y="136" class="i mon">Nov</text><text x="197.736" y="136" class="i mon">Jan</text><text x="276.226" y="136" class="i mon">Feb</text><text x="354.717" y="136" class="i mon">Mar</text><text x="452.83" y="136" class="i mon">Apr</text><text x="531.321" y="136" class="i mon">May</text><text x="629.434" y="136" class="i mon">Jun</text><text x="707.925" y="136" class="i mon">Jul</text><text x="786.415" y="136" class="i mon">Aug</text><text x="884.528" y="136" class="i mon">Sep</text><text x="963.019" y="136" class="i mon">Oct</text><text x="1041.509" y="136" class="i mon">Nov</text>
   <rect x="80" y="150" width="16.023" height="16.023" rx="3.5" fill="#141414" class="c" style="animation-delay:0.250s"><title>0 on 2025-11-23</title></rect>
@@ -408,6 +408,7 @@
   <rect x="1100.377" y="189.245" width="16.023" height="16.023" rx="3.5" fill="#707070" class="c" style="animation-delay:1.186s"><title>8 on 2026-11-24</title></rect>
   <rect x="1100.377" y="208.868" width="16.023" height="16.023" rx="3.5" fill="#b4b4b4" class="c" style="animation-delay:1.186s"><title>9 on 2026-11-25</title></rect>
   <rect x="1100.377" y="228.491" width="16.023" height="16.023" rx="3.5" fill="#3b3b3b" class="c" style="animation-delay:1.186s"><title>2 on 2026-11-26</title></rect>
+  <rect x="1100.377" y="248.113" width="16.023" height="16.023" rx="3.5" fill="#141414" class="c" style="animation-delay:1.186s"><title>0 on 2026-11-27</title></rect>
   <g clip-path="url(#lit)"><rect x="0" y="140" width="160" height="157.358" fill="url(#glow)" class="beam"/></g>
   <line x1="80" y1="309.358" x2="1120" y2="309.358" stroke="#232323"/>
   <text x="210" y="379.358" text-anchor="middle" class="b" font-size="54" fill="url(#plat)">198</text>
